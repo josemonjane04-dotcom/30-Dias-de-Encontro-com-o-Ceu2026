@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>30 Dias de Encontro com o Céu — José Monjane</title>
+  <meta name="description" content="30 Dias de Encontro com o Céu — Devocional diário para renovar sua fé, com mensagens, orações e desafios práticos. Comece hoje sua transformação espiritual." />
+  <meta name="author" content="José Monjane" />
+  <link rel="icon" href="https://i.imgur.com/f9X8L7X.jpg" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f8fbff;
+      --accent1:#a7c7ff;
+      --accent2:#e0d4f7;
+      --gold:#d4af37;
+      --text:#222;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto;scroll-behavior:smooth}
+    a{color:inherit;text-decoration:none}
+
+    .hero{position:relative;min-height:86vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:48px 20px;background:linear-gradient(180deg, rgba(6,22,50,0.35), rgba(6,22,50,0.12)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;color:#fff;}
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));mix-blend-mode:soft-light;}
+    .hero-inner{position:relative;z-index:2;max-width:920px;padding:20px}
+    .kicker{display:inline-block;background:rgba(255,255,255,0.12);padding:6px 12px;border-radius:999px;font-weight:600;margin-bottom:18px;font-size:0.95rem}
+    h1{font-family:'Playfair Display',serif;font-size:2.7rem;margin:12px 0 8px;line-height:1.05}
+    p.lead{font-size:1.05rem;margin:0 auto;max-width:720px;color:rgba(255,255,255,0.95)}
+    .hero-ctas{margin-top:22px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;background:linear-gradient(90deg,var(--gold),#ffd666);color:#111;box-shadow:0 8px 20px rgba(20,20,40,0.12);transition:transform .22s ease,box-shadow .22s ease}
+    .btn.secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.18)}
+    .btn:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,20,40,0.18)}
+
+    .container{max-width:1100px;margin:0 auto;padding:48px 20px}
+    .about{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:center}
+    .about h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:0 0 12px}
+    .about p{color:var(--muted);margin:0 0 8px}
+    .ebook-cover{width:100%;border-radius:12px;box-shadow:0 12px 40px rgba(8,20,40,0.12)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+    .card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(8,20,40,0.06);transition:transform .25s ease}
+    .card:hover{transform:translateY(-6px)}
+    .card h3{margin:0 0 8px;font-size:1.05rem}
+    .author{display:flex;gap:22px;align-items:center;margin-top:44px}
+    .author-photo{width:140px;height:140px;border-radius:50%;object-fit:cover;box-shadow:0 12px 30px rgba(0,0,0,0.12);border:4px solid rgba(255,255,255,0.6)}
+    .slogans{background:linear-gradient(135deg,var(--accent1),var(--accent2));padding:38px;border-radius:16px;margin:42px 0;color:#122}
+    .slogans p{margin:6px 0;font-style:italic;font-size:1.05rem;text-align:center;color:#06233b}
+    .cta{background:linear-gradient(135deg,#fff,#f4f9ff);padding:48px;border-radius:18px;text-align:center;box-shadow:0 14px 40px rgba(8,20,40,0.06)}
+    .price{font-size:2rem;font-weight:800;color:#0b2340;margin:8px 0}
+    footer{padding:28px 20px;text-align:center;color:var(--muted);margin-top:28px}
+    .socials{display:flex;gap:12px;justify-content:center;margin-top:12px}
+    @media (max-width:980px){.about{grid-template-columns:1fr}.cards{grid-template-columns:1fr}h1{font-size:2.2rem}}
+    .reveal{opacity:0;transform:translateY(18px);transition:all .7s ease}.reveal.show{opacity:1;transform:none}
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="kicker">Devocional de 30 dias</div>
+      <h1>30 Dias de Encontro com o Céu</h1>
+      <p class="lead">Transforme sua rotina em uma jornada espiritual: reflexões, orações e desafios diários que conduzem você à presença de Deus.</p>
+      <div class="hero-ctas">
+        <a class="btn" id="buy-btn" href="#comprar" title="Comprar agora">Quero Começar Agora</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="about reveal">
+      <div>
+        <h2>Um devocional que toca a alma</h2>
+        <p>“30 Dias de Encontro com o Céu” não é apenas leitura — é convite: 30 dias para silenciar, ouvir e crescer em intimidade com Deus. Cada dia traz leitura, oração e um desafio prático.</p>
+        <div style="margin-top:18px;">
+          <a class="btn" href="#comprar">Baixe e comece hoje</a>
+        </div>
+      </div>
+      <div>
+        <img class="ebook-cover" src="https://i.imgur.com/1rwhhip.jpg" alt="Capa do e-book">
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2 style="text-align:center;margin-bottom:12px">Por que este devocional é diferente?</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Inspiração Diária</h3>
+          <p>Textos curtos e profundos pensados para trazer paz e clareza ao seu dia.</p>
+        </div>
+        <div class="card">
+          <h3>Conexão com o Divino</h3>
+          <p>Orações e exercícios que ajudam você a ouvir Deus e experimentar Sua presença.</p>
+        </div>
+        <div class="card">
+          <h3>Aplicação Prática</h3>
+          <p>Desafios diários para cultivar hábitos espirituais reais e transformadores.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="author reveal">
+      <img class="author-photo" src="https://i.imgur.com/f9X8L7X.jpg" alt="Foto do autor">
+      <div class="author-info">
+        <h3>Sobre o autor — José Monjane</h3>
+        <p>José é criador de conteúdos motivacionais e devocionais. Seu desejo é ver vidas restauradas e corações acesos pela presença de Deus. Este devocional nasceu de experiências de oração e busca sincera por intimidade com o Pai.</p>
+      </div>
+    </section>
+
+    <section class="slogans reveal">
+      <p>“Não é apenas leitura — é transformação.”</p>
+      <p>“Um encontro diário com a presença que muda tudo.”</p>
+      <p>“30 dias para reacender a luz da fé dentro de você.”</p>
+    </section>
+
+    <section id="comprar" class="cta reveal">
+      <h2>Comece seu Encontro com o Céu hoje</h2>
+      <p class="price">Preço especial: R$ 29,90</p>
+      <div class="highlights">
+        <div class="badge">30 Leituras Diárias</div>
+        <div class="badge">Orações e Desafios</div>
+        <div class="badge">PDF + Versão para celular</div>
+      </div>
+      <div style="margin-top:18px;">
+        <a class="btn" href="https://go.hotmart.com/N102963691X?dp=1" target="_blank">Adquirir Agora — R$ 29,90</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="font-weight:700">© 2025 José Monjane</div>
+    <div style="margin-top:6px;color:var(--muted)">Um devocional criado para edificar e abençoar vidas.</div>
+
+    <div class="socials">
+      <a href="https://www.instagram.com/reflexao_biblica_celestial?igsh=b2FrZ2ViMW9laW96" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@frases_biblicas8" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      reveals.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < triggerBottom) el.classList.add('show');
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+
+</body>
+</html>
